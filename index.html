@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Message Classifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Customer Message Classifier</h1>
+      <p class="subtitle">AI-powered category, sentiment & auto-reply generator</p>
+    </header>
+
+    <section class="samples-section">
+      <div class="samples-label">Try a sample message</div>
+      <div class="samples" id="samples"></div>
+    </section>
+
+    <section class="input-section">
+      <textarea id="msgInput" placeholder="Type or paste a customer message here… (Ctrl+Enter to analyze)"></textarea>
+      <button id="analyzeBtn" onclick="analyze()">Analyze ↗</button>
+    </section>
+
+    <section id="resultsArea" class="results-area"></section>
+  </div>
+
+  <script src="env.js"></script>
+  <script src="samples.js"></script>
+  <script src="classifier.js"></script>
+</body>
+</html>
